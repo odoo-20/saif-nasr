@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Nasr;Saif Eldin;;;
+FN:Saif Eldin Nasr
+ORG:Scalebox for Digital Services
+TITLE:Senior Odoo ERP Consultant (Odoo Certified)
+TEL;TYPE=CELL,VOICE:+201022598660
+TEL;TYPE=WORK,VOICE:+201022074143
+EMAIL;TYPE=PREF,INTERNET:saifnasr100.sn@gmail.com
+EMAIL;TYPE=WORK,INTERNET:info@scbox.pro
+URL:https://scale.scbox.pro
+item1.URL:https://www.linkedin.com/in/saif-nasr-511751111
+item1.X-ABLabel:LinkedIn
+ADR;TYPE=WORK:;;32 Al Haram St;Giza;;Egypt
+NOTE:Odoo Certified Senior ERP Consultant | Scalebox for Digital Services (Egypt & Saudi Arabia)
+END:VCARD
